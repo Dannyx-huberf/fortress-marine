@@ -409,12 +409,6 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="container">
-          <p className="hm-client-note">
-            Client names are reproduced from the supplied company profile and are not presented as
-            current endorsements.
-          </p>
-        </div>
       </section>
 
       {/* CTA */}
