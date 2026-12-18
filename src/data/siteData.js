@@ -3,7 +3,7 @@ export const company = {
   shortName: 'FORTRESS',
   tagline: 'Oil, Marine and Allied Services',
   address: 'Plot 1200, A Close, 6th, Lagos, Nigeria',
-  phones: ['+234 803 328 5332', '+234 701 106 61289', '+234 810 862 3158'],
+  phones: ['+234 803 328 5332', '+234 701 106 61289',],
   email: 'fortressmls@yahoo.co.uk',
   additionalEmail: 'ayozieugochukwu@gmail.com',
   rc: '1061085',
