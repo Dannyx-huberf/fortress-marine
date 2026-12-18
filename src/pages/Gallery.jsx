@@ -118,8 +118,7 @@ export default function Gallery() {
                   <small>{current.category}</small>
                   <h3>{current.title}</h3>
                   <p>
-                    Illustrative visual reference. Approved company project photographs can be
-                    swapped in directly via <code>siteData.js</code>.
+                    Illustrative visual reference.
                   </p>
                 </div>
 

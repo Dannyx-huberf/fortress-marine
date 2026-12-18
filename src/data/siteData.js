@@ -10,6 +10,7 @@ export const company = {
   whatsapp: '2348033285332',
 }
 
+
 export const services = [
   {
     id: 'oil-gas',
@@ -17,7 +18,7 @@ export const services = [
     title: 'Oil and Gas',
     description: 'Professional oil and gas services supporting marine, offshore and industrial operations.',
     details: ['Oil and gas services'],
-    image: './images/og1.png',
+    image: '/images/og1.png',
   },
   {
     id: 'estate-agency',
@@ -25,7 +26,7 @@ export const services = [
     title: 'Estate Agency',
     description: 'Real estate and property agency services connecting clients with suitable properties and opportunities.',
     details: ['Property sales', 'Property leasing', 'Real estate consultancy'],
-    image: './images/ea1.png',
+    image: '/images/ea1.png',
   },
   {
     id: 'marine-consultancy',
@@ -33,7 +34,7 @@ export const services = [
     title: 'Marine Consultancy',
     description: 'Marine consultancy and professional advisory services supporting safe and efficient maritime operations.',
     details: ['Marine consultancy', 'Operational advisory', 'Marine technical support'],
-    image: './images/mc1.png',
+    image: '/images/mc1.png',
   },
   {
     id: 'general-merchandise',
@@ -49,7 +50,7 @@ export const services = [
     title: 'Cargo Survey Inspections',
     description: 'Cargo inspection and survey services ensuring accuracy, quality and accountability throughout cargo operations.',
     details: ['Cargo condition inspections', 'Loading and discharge surveys', 'Cargo quantity verification', 'Damage assessment'],
-    image: './images/cs1.png',
+    image: '/images/cs2.png',
   },
   {
     id: 'clearing-forwarding',
@@ -57,7 +58,7 @@ export const services = [
     title: 'Clearing and Forwarding Agency',
     description: 'Reliable cargo clearing and forwarding support to facilitate smooth and efficient movement of goods.',
     details: ['Cargo clearing', 'Freight forwarding', 'Import and export support', 'Logistics coordination'],
-    image: './images/c1.png',
+    image: '/images/c1.png',
   },
   {
     id: 'furniture-building',
@@ -65,7 +66,7 @@ export const services = [
     title: 'Furniture Design and Buildings',
     description: 'Furniture design, building and construction solutions tailored to functional and modern spaces.',
     details: ['Furniture design', 'Furniture production', 'Building services'],
-    image: './images/h1.png',
+    image: '/images/h1.png',
   },
   {
     id: 'security',
@@ -73,7 +74,7 @@ export const services = [
     title: 'Security Onboard Vessel / Ashore',
     description: 'Security services for vessels and shore-based operations, helping protect personnel, assets and operations.',
     details: ['Onboard vessel security', 'Shore-based security', 'Operational security support'],
-    image: './images/mc2.png',
+    image: '/images/mc2.png',
   },
   {
     id: 'ship-chandelling',
@@ -84,6 +85,7 @@ export const services = [
     image: 'https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=1200&q=85',
   },
 ];
+
 
 export const galleryItems = [
   {

@@ -92,7 +92,7 @@ export default function Services() {
       <PageHero
         eyebrow="Our Capabilities"
         title="Marine and industrial services, connected by expertise."
-        description="Explore the surveying, offshore, engineering and allied capabilities described in the Fortress company profile."
+        description="Explore the surveying, offshore, engineering and allied capabilities."
         image={heroImage}
         meta={`CAPABILITY INDEX · ${String(list.length).padStart(2, '0')} DISCIPLINES`}
       />

@@ -101,7 +101,7 @@ export default function Projects() {
       <PageHero
         eyebrow="Project Experience"
         title="Field experience across marine environments."
-        description="A selection of assignments recorded in the supplied Fortress company profile."
+        description="List of Project we have embarked on and delivered"
         image={heroImage}
         meta="FIELD LOGBOOK · MARINE & OFFSHORE"
       />
@@ -110,7 +110,7 @@ export default function Projects() {
         <div className="container">
           <Reveal className="pj-head">
             <span className="pj-kicker">Selected experience</span>
-            <h2 className="pj-h2">Work documented in the company profile.</h2>
+            <h2 className="pj-h2">Projects Embarked on and Delivered.</h2>
             <p className="pj-body">
               Tap any project record to open its dossier; tap again to close it.
             </p>

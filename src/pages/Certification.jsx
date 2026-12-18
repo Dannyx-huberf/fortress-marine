@@ -12,7 +12,7 @@ export default function Certification() {
       <PageHero
         eyebrow="Corporate Credentials"
         title="Company registration and credentials."
-        description="Corporate information and the Certificate of Incorporation supplied in the Fortress company profile."
+        description="Corporate information and the Certificate of Incorporation."
         image={heroImage}
         meta="CAC REGISTRY · FEDERAL REPUBLIC OF NIGERIA"
       />
@@ -24,8 +24,8 @@ export default function Certification() {
             <span className="ct-kicker">Corporate registration</span>
             <h2 className="ct-h2">Registered in the Federal Republic of Nigeria.</h2>
             <p className="ct-lead">
-              The supplied company profile includes a Certificate of Incorporation issued by the
-              Corporate Affairs Commission.
+              The Certificate of Incorporation issued by the
+              Corporate Affairs Commission can be found below.
             </p>
 
             <div className="ct-registry">
@@ -51,8 +51,7 @@ export default function Certification() {
             </div>
 
             <p className="ct-note">
-              The certificate image is reproduced from page 24 of the supplied PDF. Please verify
-              the document is current and suitable for public display before publishing.
+              Download the Certicate below, Authentic and Genuine.
             </p>
 
             <a
