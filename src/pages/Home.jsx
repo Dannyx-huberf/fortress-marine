@@ -221,7 +221,7 @@ export default function Home() {
             </div>
 
             <Link to="/about" className="hm-link">
-              More about Fortress <ArrowUpRight size={16} />
+              More about Fortress Marine Logistic Service Ltd <ArrowUpRight size={14} />
             </Link>
           </Reveal>
         </div>
